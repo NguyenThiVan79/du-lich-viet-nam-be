@@ -66,7 +66,7 @@ from app.models.user import User
 
 # Import routers
 from app.routers import hello, auth
-
+from app.routers import category, destination
 
 app = FastAPI(
     title="Du Lich Viet Nam API",
@@ -102,9 +102,21 @@ app.include_router(
     tags=["Authentication"]
 )
 
+app.include_router(
+    category.router,
+    prefix="/api",
+    tags=["Categories"]
+)
+
+app.include_router(
+    destination.router,
+    prefix="/api",
+    tags=["Destinations"]
+)
 
 @app.get("/")
 def root():
     return {
         "message": "Du Lich Viet Nam API is running"
     }
+
