@@ -1,3 +1,4 @@
+import traceback
 import os
 import jwt
 
@@ -11,6 +12,7 @@ from dotenv import load_dotenv
 
 from app.database import get_db
 from app.models.user import User
+from app.models.role import Role
 from app.schemas.user import (
     UserRegister,
     UserLogin,
@@ -46,6 +48,7 @@ def register(
     user_data: UserRegister,
     db: Session = Depends(get_db)
 ):
+    # 1. Kiểm tra tài khoản đã tồn tại
     existing_user = db.query(User).filter(
         (User.email == user_data.email) |
         (User.username == user_data.username)
@@ -57,12 +60,33 @@ def register(
             detail="Email hoặc tên đăng nhập đã tồn tại"
         )
 
+    # 2. Tìm vai trò user trong bảng roles
+    default_role = db.query(Role).filter(
+        Role.name == "user"
+    ).first()
+
+    if default_role is None:
+        raise HTTPException(
+            status_code=500,
+            detail="Không tìm thấy vai trò user trong bảng roles"
+        )
+
+    # 3. Kiểm tra ID vai trò
+    if default_role.id is None:
+        raise HTTPException(
+            status_code=500,
+            detail="ID vai trò user không hợp lệ"
+        )
+
+    print("ROLE USER ID:", default_role.id)
+
+    # 4. Tạo tài khoản mới
     new_user = User(
         full_name=user_data.full_name,
         username=user_data.username,
         email=str(user_data.email),
         hashed_password=hash_password(user_data.password),
-         role="user"
+        role_id=default_role.id
     )
 
     try:
@@ -70,14 +94,18 @@ def register(
         db.commit()
         db.refresh(new_user)
 
-    except IntegrityError:
+    except IntegrityError as e:
         db.rollback()
+
+        print("REGISTER ERROR:", repr(e.orig))
+
         raise HTTPException(
             status_code=400,
-            detail="Email hoặc tên đăng nhập đã tồn tại"
+            detail="Không thể lưu tài khoản. Hãy kiểm tra lỗi Backend."
         )
 
     return new_user
+
 
 
 # API ĐĂNG NHẬP
@@ -169,13 +197,10 @@ def get_me(
     return current_user
 
 # KIỂM TRA QUYỀN ADMIN
-def get_current_admin(
-    current_user: User = Depends(get_current_user)
-):
-    if current_user.role != "admin":
+def get_current_admin(current_user: User = Depends(get_current_user)):
+    if current_user.role_info is None or current_user.role_info.name != "admin":
         raise HTTPException(
             status_code=403,
             detail="Bạn không có quyền truy cập chức năng này"
         )
-
     return current_user

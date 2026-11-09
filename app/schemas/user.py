@@ -1,5 +1,5 @@
 
-from pydantic import BaseModel, EmailStr, Field, ConfigDict
+from pydantic import BaseModel, EmailStr, Field, ConfigDict, AliasPath
 
 
 class UserRegister(BaseModel):
@@ -20,7 +20,12 @@ class UserResponse(BaseModel):
     username: str
     email: EmailStr
     is_active: bool
-    role: str
+
+    # Lấy tên quyền từ bảng roles thông qua role_info
+    # Nhưng tên trường JSON trả về vẫn là "role"
+    role: str = Field(
+        validation_alias=AliasPath("role_info", "name")
+    )
 
     model_config = ConfigDict(from_attributes=True)
 
