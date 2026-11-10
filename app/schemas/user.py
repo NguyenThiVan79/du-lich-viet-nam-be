@@ -1,6 +1,6 @@
 
 from pydantic import BaseModel, EmailStr, Field, ConfigDict, AliasPath
-
+from pydantic import model_validator
 
 class UserRegister(BaseModel):
     full_name: str = Field(min_length=2, max_length=100)
@@ -34,3 +34,19 @@ class TokenResponse(BaseModel):
     access_token: str
     token_type: str
     user: UserResponse
+
+
+class ForgotPasswordRequest(BaseModel):
+    email: EmailStr
+
+
+class ResetPasswordRequest(BaseModel):
+    token: str = Field(min_length=20)
+    new_password: str = Field(min_length=8, max_length=128)
+    confirm_password: str = Field(min_length=8, max_length=128)
+
+    @model_validator(mode="after")
+    def check_passwords_match(self):
+        if self.new_password != self.confirm_password:
+            raise ValueError("Mật khẩu xác nhận không khớp")
+        return self
