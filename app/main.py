@@ -66,7 +66,7 @@ from app.models.user import User
 
 # Import routers
 from app.routers import hello, auth
-from app.routers import category, destination
+from app.routers import category, destination, province
 
 app = FastAPI(
     title="Du Lich Viet Nam API",
@@ -112,6 +112,12 @@ app.include_router(
     destination.router,
     prefix="/api",
     tags=["Destinations"]
+)
+
+app.include_router(
+    province.router,
+    prefix="/api",
+    tags=["Provinces"]
 )
 
 @app.get("/")
