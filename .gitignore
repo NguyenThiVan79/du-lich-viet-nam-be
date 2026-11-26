@@ -2,27 +2,34 @@
 __pycache__/
 *.py[cod]
 *.pyo
+*.egg-info/
+build/
+dist/
 
 # Virtual environment
 .venv/
 venv/
+env/
 
 # Environment variables
 .env
+.env.*
+!.env.example
 
 # IDE
 .vscode/
+.idea/
 
 # Testing
 .pytest_cache/
 .coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
 
 # Logs
 *.log
 
-# Java Maven (old project)
-target/
-.mvn/
-mvnw
-mvnw.cmd
-pom.xml
+# OS
+.DS_Store
+Thumbs.db
