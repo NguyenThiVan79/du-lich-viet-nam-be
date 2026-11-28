@@ -1,21 +1,24 @@
 from datetime import datetime
 from fastapi import APIRouter, Depends, HTTPException, status
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session, joinedload
 from sqlalchemy.exc import IntegrityError
 
 from app.database import get_db
 from app.models.category import Category
+from app.models.destination import Destination
 from app.schemas.category import (
     CategoryCreate,
     CategoryUpdate,
-    CategoryResponse
+    CategoryResponse,
+    CategoryDetailResponse,
+    PublicCategoryResponse,
 )
 from app.routers.auth import get_current_admin
 
 router = APIRouter()
 
 
-@router.get("/categories")
+@router.get("/categories", response_model=list[PublicCategoryResponse])
 def get_categories(db: Session = Depends(get_db)):
     categories = (
         db.query(Category)
@@ -34,6 +37,34 @@ def get_categories(db: Session = Depends(get_db)):
         }
         for category in categories
     ]
+
+
+@router.get("/categories/{slug}", response_model=CategoryDetailResponse)
+def get_category_detail(slug: str, db: Session = Depends(get_db)):
+    category = db.query(Category).filter(
+        Category.slug == slug, Category.is_active.is_(True)
+    ).first()
+    if category is None:
+        raise HTTPException(status_code=404, detail="Không tìm thấy danh mục du lịch")
+
+    destinations = (
+        db.query(Destination)
+        .join(Category, Destination.category_id == Category.id)
+        .options(joinedload(Destination.category), joinedload(Destination.province))
+        .filter(Destination.category_id == category.id, Destination.is_active.is_(True), Category.is_active.is_(True))
+        .order_by(Destination.is_featured.desc(), Destination.id.asc())
+        .all()
+    )
+    return {
+        "id": category.id,
+        "name": category.name,
+        "slug": category.slug,
+        "description": category.description,
+        "image": category.image,
+        "destinations": destinations,
+    }
+
+
 @router.get(
     "/admin/categories",
     response_model=list[CategoryResponse]
@@ -181,4 +212,3 @@ def delete_category(
         "message": "Đã ẩn danh mục thành công",
         "id": category.id
     }
-   

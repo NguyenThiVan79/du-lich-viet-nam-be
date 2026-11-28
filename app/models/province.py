@@ -6,7 +6,7 @@ from app.database import Base
 class Province(Base):
     __tablename__ = "provinces"
 
-    id = Column(Integer, primary_key=True, index=True)
+    id = Column(Integer, primary_key=True)
     name = Column(String(100), nullable=False)
     slug = Column(String(120), unique=True, nullable=False)
     region = Column(String(50), nullable=True)

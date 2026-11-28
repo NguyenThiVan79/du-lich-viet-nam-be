@@ -237,11 +237,15 @@ def get_current_user(
         if user_id is None:
             raise credentials_exception
 
+        user_id = int(user_id)
+        if user_id <= 0:
+            raise credentials_exception
+
     except (jwt.InvalidTokenError, ValueError, TypeError):
         raise credentials_exception
 
     user = db.query(User).filter(
-        User.id == int(user_id)
+        User.id == user_id
     ).first()
 
     if user is None or not user.is_active:

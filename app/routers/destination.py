@@ -1,6 +1,7 @@
 from datetime import datetime
-from fastapi import APIRouter, Depends, HTTPException, status
-from sqlalchemy.orm import Session
+from typing import Annotated
+from fastapi import APIRouter, Depends, HTTPException, Query, status
+from sqlalchemy.orm import Session, joinedload
 from sqlalchemy.exc import IntegrityError
 
 from app.database import get_db
@@ -11,23 +12,52 @@ from app.models.province import Province
 from app.schemas.destination import (
     DestinationCreate,
     DestinationUpdate,
-    DestinationResponse
+    DestinationResponse,
+    PublicDestinationResponse,
+    DestinationSearchResponse,
 )
+from app.services.destination_search import filter_destination_query
 
 from app.routers.auth import get_current_admin
 
 router = APIRouter()
 
 
-@router.get("/destinations")
-def get_destinations(db: Session = Depends(get_db)):
-    destinations = (
+def public_destinations_query(db: Session):
+    return (
         db.query(Destination)
-        .filter(Destination.is_active == True)
-        .order_by(Destination.id.asc())
-        .all()
+        .join(Category, Destination.category_id == Category.id)
+        .options(joinedload(Destination.category), joinedload(Destination.province))
+        .filter(Destination.is_active.is_(True), Category.is_active.is_(True))
     )
 
+
+@router.get("/search/destinations", response_model=DestinationSearchResponse)
+def search_destinations(
+    db: Session = Depends(get_db),
+    search: Annotated[str, Query(max_length=200)] = "",
+    category_id: Annotated[int | None, Query(gt=0, le=2147483647)] = None,
+    province_id: Annotated[int | None, Query(gt=0, le=2147483647)] = None,
+    is_featured: bool | None = None,
+    page: Annotated[int, Query(ge=1, le=1000000)] = 1,
+    page_size: Annotated[int, Query(ge=1, le=48)] = 8,
+):
+    query = filter_destination_query(
+        public_destinations_query(db), search, category_id, province_id, is_featured
+    )
+    total = query.count()
+    total_pages = (total + page_size - 1) // page_size
+    page = min(page, max(total_pages, 1))
+    items = (
+        query.order_by(Destination.is_featured.desc(), Destination.id.asc())
+        .offset((page - 1) * page_size).limit(page_size).all()
+    )
+    return {"items": items, "total": total, "page": page, "page_size": page_size, "total_pages": total_pages}
+
+
+@router.get("/destinations", response_model=list[PublicDestinationResponse])
+def get_destinations(db: Session = Depends(get_db)):
+    destinations = public_destinations_query(db).order_by(Destination.id.asc()).all()
     return [
         {
             "id": destination.id,
@@ -40,15 +70,25 @@ def get_destinations(db: Session = Depends(get_db)):
             "is_featured": destination.is_featured,
             "category": {
                 "id": destination.category.id,
-                "name": destination.category.name
+                "name": destination.category.name,
+                "slug": destination.category.slug,
             },
             "province": {
                 "id": destination.province.id,
-                "name": destination.province.name
+                "name": destination.province.name,
+                "slug": destination.province.slug,
             }
         }
         for destination in destinations
     ]
+
+
+@router.get("/destinations/{slug}", response_model=PublicDestinationResponse)
+def get_destination_detail(slug: str, db: Session = Depends(get_db)):
+    destination = public_destinations_query(db).filter(Destination.slug == slug).first()
+    if destination is None:
+        raise HTTPException(status_code=404, detail="Không tìm thấy địa điểm du lịch")
+    return destination
 
 @router.get(
     "/admin/destinations",

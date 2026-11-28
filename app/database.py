@@ -1,12 +1,13 @@
 
 import os
+from pathlib import Path
 
 from dotenv import load_dotenv
 from sqlalchemy import create_engine, URL
 from sqlalchemy.orm import declarative_base, sessionmaker
 
 # Đọc thông tin từ file .env
-load_dotenv()
+load_dotenv(Path(__file__).resolve().parents[1] / ".env")
 
 # Cấu hình kết nối PostgreSQL
 database_url = URL.create(

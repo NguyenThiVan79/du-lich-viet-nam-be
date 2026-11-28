@@ -1,16 +1,27 @@
 
-from pydantic import BaseModel, EmailStr, Field, ConfigDict, AliasPath
+from typing import Annotated
+
+from pydantic import BaseModel, EmailStr, Field, ConfigDict, AliasPath, BeforeValidator
 from pydantic import model_validator
 
+
+def strip_identity_whitespace(value: object) -> object:
+    return value.strip() if isinstance(value, str) else value
+
+
+TrimmedText = Annotated[str, BeforeValidator(strip_identity_whitespace)]
+InputEmail = Annotated[EmailStr, BeforeValidator(strip_identity_whitespace)]
+
+
 class UserRegister(BaseModel):
-    full_name: str = Field(min_length=2, max_length=100)
-    username: str = Field(min_length=3, max_length=50)
-    email: EmailStr
+    full_name: TrimmedText = Field(min_length=2, max_length=100)
+    username: TrimmedText = Field(min_length=3, max_length=50)
+    email: InputEmail = Field(max_length=150)
     password: str = Field(min_length=8, max_length=128)
 
 
 class UserLogin(BaseModel):
-    email: EmailStr
+    email: InputEmail = Field(max_length=150)
     password: str
 
 
@@ -37,7 +48,7 @@ class TokenResponse(BaseModel):
 
 
 class ForgotPasswordRequest(BaseModel):
-    email: EmailStr
+    email: InputEmail = Field(max_length=150)
 
 
 class ResetPasswordRequest(BaseModel):
