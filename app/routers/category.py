@@ -41,6 +41,9 @@ def get_categories(db: Session = Depends(get_db)):
 
 @router.get("/categories/{slug}", response_model=CategoryDetailResponse)
 def get_category_detail(slug: str, db: Session = Depends(get_db)):
+    # Keep links to the merged category usable without exposing a duplicate row.
+    if slug == "danh-muc-sinh-thai":
+        slug = "sinh-thai"
     category = db.query(Category).filter(
         Category.slug == slug, Category.is_active.is_(True)
     ).first()

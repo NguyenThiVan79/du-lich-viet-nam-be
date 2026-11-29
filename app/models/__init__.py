@@ -3,7 +3,6 @@ from app.models.role import Role
 from app.models.category import Category
 from app.models.province import Province
 from app.models.destination import Destination
-from app.models.destination_image import DestinationImage
 from app.models.favorite import Favorite
 from app.models.review import Review
 from app.models.tag import Tag

@@ -32,8 +32,3 @@ class Destination(Base):
 
     category = relationship("Category")
     province = relationship("Province")
-    images = relationship(
-        "DestinationImage",
-        back_populates="destination",
-        cascade="all, delete-orphan"
-    )

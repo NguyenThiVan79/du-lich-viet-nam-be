@@ -2,11 +2,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.database import Base, engine
-
-# Import model để SQLAlchemy nhận diện bảng
-from app.models.user import User
-
 # Import routers
 from app.routers import hello, auth
 from app.routers import category, destination, province, user, statistics
@@ -26,10 +21,6 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
-
-# Tạo bảng nếu chưa tồn tại
-Base.metadata.create_all(bind=engine)
 
 
 # Đăng ký router

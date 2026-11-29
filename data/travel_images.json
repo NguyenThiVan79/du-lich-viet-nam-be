@@ -1,0 +1,338 @@
+{
+  "photos": {
+    "phu-quoc": {
+      "file": "Bai Sao Beach.jpg",
+      "author": "Prince Roy",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bai_Sao_Beach.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bai_Sao_Beach.jpg/1280px-Bai_Sao_Beach.jpg"
+    },
+    "eo-gio": {
+      "file": "Eo Gió - Nhơn Lý.jpg",
+      "author": "Hưng Hồ Bá",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Eo_Gi%C3%B3_-_Nh%C6%A1n_L%C3%BD.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Eo_Gi%C3%B3_-_Nh%C6%A1n_L%C3%BD.jpg/1280px-Eo_Gi%C3%B3_-_Nh%C6%A1n_L%C3%BD.jpg"
+    },
+    "nha-trang": {
+      "file": "Beach at Nha Trang, Vietnam.jpg",
+      "author": "Bruce Tuten",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Beach_at_Nha_Trang%2C_Vietnam.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Beach_at_Nha_Trang%2C_Vietnam.jpg"
+    },
+    "my-khe": {
+      "file": "My Khe Beach 1.jpg",
+      "author": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:My_Khe_Beach_1.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/My_Khe_Beach_1.jpg/1280px-My_Khe_Beach_1.jpg"
+    },
+    "ha-long": {
+      "file": "Ha Long Bay, Vietnam.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay%2C_Vietnam.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Ha_Long_Bay%2C_Vietnam.jpg/1280px-Ha_Long_Bay%2C_Vietnam.jpg"
+    },
+    "da-lat": {
+      "file": "475 Vietnam Aussicht auf Dalat.jpg",
+      "author": "Alice Stoecklin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:475_Vietnam_Aussicht_auf_Dalat.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/475_Vietnam_Aussicht_auf_Dalat.jpg"
+    },
+    "sa-pa": {
+      "file": "Terraced fields Sa Pa 2.jpg",
+      "author": "Pedro Alonso",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Terraced_fields_Sa_Pa_2.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Terraced_fields_Sa_Pa_2.jpg/1280px-Terraced_fields_Sa_Pa_2.jpg"
+    },
+    "con-dao": {
+      "file": "Bãi biển Đất Dốc Côn Đảo - panoramio.jpg",
+      "author": "Tuderna",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:B%C3%A3i_bi%E1%BB%83n_%C4%90%E1%BA%A5t_D%E1%BB%91c_C%C3%B4n_%C4%90%E1%BA%A3o_-_panoramio.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/B%C3%A3i_bi%E1%BB%83n_%C4%90%E1%BA%A5t_D%E1%BB%91c_C%C3%B4n_%C4%90%E1%BA%A3o_-_panoramio.jpg/1280px-B%C3%A3i_bi%E1%BB%83n_%C4%90%E1%BA%A5t_D%E1%BB%91c_C%C3%B4n_%C4%90%E1%BA%A3o_-_panoramio.jpg"
+    },
+    "hue": {
+      "file": "Imperial City, Hue, Vietnam (6927393518).jpg",
+      "author": "David McKelvey",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Imperial_City%2C_Hue%2C_Vietnam_(6927393518).jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Imperial_City%2C_Hue%2C_Vietnam_(6927393518).jpg/1280px-Imperial_City%2C_Hue%2C_Vietnam_(6927393518).jpg"
+    },
+    "cai-rang": {
+      "file": "Cai Rang Floating Market 1.jpg",
+      "author": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Cai_Rang_Floating_Market_1.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Cai_Rang_Floating_Market_1.jpg/1280px-Cai_Rang_Floating_Market_1.jpg"
+    },
+    "hoi-an": {
+      "file": "Hoi An Ancient Town.jpg",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hoi_An_Ancient_Town.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Hoi_An_Ancient_Town.jpg/1280px-Hoi_An_Ancient_Town.jpg"
+    },
+    "hoan-kiem": {
+      "file": "Hoan Kiem Lake.jpg",
+      "author": "rex pe",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hoan_Kiem_Lake.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Hoan_Kiem_Lake.jpg/1280px-Hoan_Kiem_Lake.jpg"
+    },
+    "yok-don": {
+      "file": "Yokdon01.JPG",
+      "author": "Đỗ Tuấn Hưng",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Yokdon01.JPG",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Yokdon01.JPG"
+    },
+    "phong-nha": {
+      "file": "Phong Nha-Ke Bang cave3.jpg",
+      "author": "[Tycho]",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Phong_Nha-Ke_Bang_cave3.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Phong_Nha-Ke_Bang_cave3.jpg/1280px-Phong_Nha-Ke_Bang_cave3.jpg"
+    },
+    "trang-an": {
+      "file": "Trang An - 02.jpg",
+      "author": "Benjamin Smith",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Trang_An_-_02.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Trang_An_-_02.jpg/1280px-Trang_An_-_02.jpg"
+    },
+    "chua-dau": {
+      "file": "Dau pagoda.jpg",
+      "author": "Chitto",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Dau_pagoda.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Dau_pagoda.jpg"
+    },
+    "dao-ly-son": {
+      "file": "Ly Son Islands (15006161705).jpg",
+      "author": "minhphuc_99kdd",
+      "license": "Public Domain Mark 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ly_Son_Islands_(15006161705).jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Ly_Son_Islands_%2815006161705%29.jpg/1280px-Ly_Son_Islands_%2815006161705%29.jpg"
+    },
+    "dinh-fansipan": {
+      "file": "Summit of Fansipan.jpg",
+      "author": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Summit_of_Fansipan.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Summit_of_Fansipan.jpg/1280px-Summit_of_Fansipan.jpg"
+    },
+    "cao-nguyen-moc-chau": {
+      "file": "Moc-chau-tea-doi-2094890 960 720.jpg",
+      "author": "ToanNguyen",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Moc-chau-tea-doi-2094890_960_720.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Moc-chau-tea-doi-2094890_960_720.jpg"
+    },
+    "ho-ba-be": {
+      "file": "Ba Be Lake - 01.jpg",
+      "author": "Benjamin Smith",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ba_Be_Lake_-_01.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Ba_Be_Lake_-_01.jpg/1280px-Ba_Be_Lake_-_01.jpg"
+    },
+    "nui-ba-den": {
+      "file": "KDT Núi Bà Đen (10559966994).jpg",
+      "author": "Bem photography:",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:KDT_N%C3%BAi_B%C3%A0_%C4%90en_(10559966994).jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/KDT_N%C3%BAi_B%C3%A0_%C4%90en_%2810559966994%29.jpg/1280px-KDT_N%C3%BAi_B%C3%A0_%C4%90en_%2810559966994%29.jpg"
+    },
+    "hoang-thanh-thang-long": {
+      "file": "Central Sector of the Imperial Citadel of Thang Long - Hanoi.jpg",
+      "author": "katiebordner",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Central_Sector_of_the_Imperial_Citadel_of_Thang_Long_-_Hanoi.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Central_Sector_of_the_Imperial_Citadel_of_Thang_Long_-_Hanoi.jpg/1280px-Central_Sector_of_the_Imperial_Citadel_of_Thang_Long_-_Hanoi.jpg"
+    },
+    "van-mieu-quoc-tu-giam": {
+      "file": "Temple of Literature wts.jpg",
+      "author": "(WT-shared) Shoestring",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Temple_of_Literature_wts.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Temple_of_Literature_wts.jpg"
+    },
+    "thanh-nha-ho": {
+      "file": "Ho dynasty's citadel, Vietnam.jpg",
+      "author": "Loi Nguyen Duc",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ho_dynasty's_citadel%2C_Vietnam.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ho_dynasty%27s_citadel%2C_Vietnam.jpg/1280px-Ho_dynasty%27s_citadel%2C_Vietnam.jpg"
+    },
+    "thanh-dia-my-son": {
+      "file": "My Son Sanctuary, Vietnam, 2017 (52415723486).jpg",
+      "author": "JL Cogburn",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:My_Son_Sanctuary%2C_Vietnam%2C_2017_(52415723486).jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/My_Son_Sanctuary%2C_Vietnam%2C_2017_%2852415723486%29.jpg/1280px-My_Son_Sanctuary%2C_Vietnam%2C_2017_%2852415723486%29.jpg"
+    },
+    "lang-gom-bat-trang": {
+      "file": "Bat Trang pottery and ceramics village in 2016 14.jpg",
+      "author": "Vuong Tri Binh",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bat_Trang_pottery_and_ceramics_village_in_2016_14.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Bat_Trang_pottery_and_ceramics_village_in_2016_14.jpg/1280px-Bat_Trang_pottery_and_ceramics_village_in_2016_14.jpg"
+    },
+    "lang-co-duong-lam": {
+      "file": "CongLangDuongLam.jpg",
+      "author": "Ngokhong",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:CongLangDuongLam.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/CongLangDuongLam.jpg/500px-CongLangDuongLam.jpg"
+    },
+    "vuon-quoc-gia-cuc-phuong": {
+      "file": "Forest in Cuc Phuong National Park (15706323528).jpg",
+      "author": "hds",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Forest_in_Cuc_Phuong_National_Park_(15706323528).jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Forest_in_Cuc_Phuong_National_Park_%2815706323528%29.jpg/1280px-Forest_in_Cuc_Phuong_National_Park_%2815706323528%29.jpg"
+    },
+    "vuon-quoc-gia-cat-tien": {
+      "file": "Cat Tien Park, Vietnam, lowland tropical forest.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Cat_Tien_Park%2C_Vietnam%2C_lowland_tropical_forest.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Cat_Tien_Park%2C_Vietnam%2C_lowland_tropical_forest.jpg/1280px-Cat_Tien_Park%2C_Vietnam%2C_lowland_tropical_forest.jpg"
+    },
+    "rung-tram-tra-su": {
+      "file": "Trà sư, rừng tràm, tinh bien chaudoc, angiang, vietnam - panoramio.jpg",
+      "author": "trungydang",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Tr%C3%A0_s%C6%B0%2C_r%E1%BB%ABng_tr%C3%A0m%2C_tinh_bien_chaudoc%2C_angiang%2C_vietnam_-_panoramio.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Tr%C3%A0_s%C6%B0%2C_r%E1%BB%ABng_tr%C3%A0m%2C_tinh_bien_chaudoc%2C_angiang%2C_vietnam_-_panoramio.jpg/1280px-Tr%C3%A0_s%C6%B0%2C_r%E1%BB%ABng_tr%C3%A0m%2C_tinh_bien_chaudoc%2C_angiang%2C_vietnam_-_panoramio.jpg"
+    },
+    "vuon-quoc-gia-tram-chim": {
+      "file": "Đồng cỏ và chim nước.jpg",
+      "author": "Quoilp",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93ng_c%E1%BB%8F_v%C3%A0_chim_n%C6%B0%E1%BB%9Bc.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/%C4%90%E1%BB%93ng_c%E1%BB%8F_v%C3%A0_chim_n%C6%B0%E1%BB%9Bc.jpg"
+    },
+    "vuon-quoc-gia-u-minh-thuong": {
+      "file": "U Minh Thuong nayional park.jpg",
+      "author": "HaiLit",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:U_Minh_Thuong_nayional_park.jpg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/U_Minh_Thuong_nayional_park.jpg/1280px-U_Minh_Thuong_nayional_park.jpg"
+    },
+    "vuon-quoc-gia-mui-ca-mau": {
+      "file": "Mui Ca Mau 005.JPG",
+      "author": "Ctvn wikiviet",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Mui_Ca_Mau_005.JPG",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Mui_Ca_Mau_005.JPG/1280px-Mui_Ca_Mau_005.JPG"
+    },
+    "khu-bao-ton-thien-nhien-van-long": {
+      "file": "Van Long Nature Wetland Reserve Riet Grotten Kalksteen Ninh Binh (53017).jpg",
+      "author": "Andre Hospers",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Van_Long_Nature_Wetland_Reserve_Riet_Grotten_Kalksteen_Ninh_Binh_(53017).jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Van_Long_Nature_Wetland_Reserve_Riet_Grotten_Kalksteen_Ninh_Binh_%2853017%29.jpg/1280px-Van_Long_Nature_Wetland_Reserve_Riet_Grotten_Kalksteen_Ninh_Binh_%2853017%29.jpg"
+    },
+    "vuon-quoc-gia-bach-ma": {
+      "file": "Dãy núi Bạch Mã, nhìn từ sân bay Đà Nẵng.JPG",
+      "author": "ASM~viwiki",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:D%C3%A3y_n%C3%BAi_B%E1%BA%A1ch_M%C3%A3%2C_nh%C3%ACn_t%E1%BB%AB_s%C3%A2n_bay_%C4%90%C3%A0_N%E1%BA%B5ng.JPG",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/D%C3%A3y_n%C3%BAi_B%E1%BA%A1ch_M%C3%A3%2C_nh%C3%ACn_t%E1%BB%AB_s%C3%A2n_bay_%C4%90%C3%A0_N%E1%BA%B5ng.JPG/1280px-D%C3%A3y_n%C3%BAi_B%E1%BA%A1ch_M%C3%A3%2C_nh%C3%ACn_t%E1%BB%AB_s%C3%A2n_bay_%C4%90%C3%A0_N%E1%BA%B5ng.JPG"
+    },
+    "khu-du-lich-sinh-thai-gao-giong": {
+      "file": "Rừng tràm Gáo Giồng, Đồng Tháp - panoramio.jpg",
+      "author": "Dinh Ngoc Binh",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:R%E1%BB%ABng_tr%C3%A0m_G%C3%A1o_Gi%E1%BB%93ng%2C_%C4%90%E1%BB%93ng_Th%C3%A1p_-_panoramio.jpg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/R%E1%BB%ABng_tr%C3%A0m_G%C3%A1o_Gi%E1%BB%93ng%2C_%C4%90%E1%BB%93ng_Th%C3%A1p_-_panoramio.jpg/1280px-R%E1%BB%ABng_tr%C3%A0m_G%C3%A1o_Gi%E1%BB%93ng%2C_%C4%90%E1%BB%93ng_Th%C3%A1p_-_panoramio.jpg"
+    }
+  },
+  "categories": {
+    "bien-dao": "phu-quoc",
+    "nui-rung": "sa-pa",
+    "di-tich-lich-su": "hue",
+    "van-hoa": "hoi-an",
+    "sinh-thai": "trang-an",
+    "danh-muc-kiem-thu-2611": "phong-nha"
+  },
+  "destinations": {
+    "dao-phu-quoc": "phu-quoc",
+    "eo-gio": "eo-gio",
+    "nha-trang": "nha-trang",
+    "bai-bien-my-khe": "my-khe",
+    "vinh-ha-long": "ha-long",
+    "da-lat": "da-lat",
+    "sa-pa": "sa-pa",
+    "con-dao": "con-dao",
+    "dai-noi-hue": "hue",
+    "cho-noi-cai-rang": "cai-rang",
+    "pho-co-hoi-an": "hoi-an",
+    "ho-hoan-kiem": "hoan-kiem",
+    "vuon-quoc-gia-yok-don": "yok-don",
+    "phong-nha-ke-bang": "phong-nha",
+    "quan-the-danh-thang-trang-an": "trang-an",
+    "chua-dau": "chua-dau",
+    "dao-ly-son": "dao-ly-son",
+    "dinh-fansipan": "dinh-fansipan",
+    "cao-nguyen-moc-chau": "cao-nguyen-moc-chau",
+    "ho-ba-be": "ho-ba-be",
+    "nui-ba-den": "nui-ba-den",
+    "hoang-thanh-thang-long": "hoang-thanh-thang-long",
+    "van-mieu-quoc-tu-giam": "van-mieu-quoc-tu-giam",
+    "thanh-nha-ho": "thanh-nha-ho",
+    "thanh-dia-my-son": "thanh-dia-my-son",
+    "lang-gom-bat-trang": "lang-gom-bat-trang",
+    "lang-co-duong-lam": "lang-co-duong-lam",
+    "vuon-quoc-gia-cuc-phuong": "vuon-quoc-gia-cuc-phuong",
+    "vuon-quoc-gia-cat-tien": "vuon-quoc-gia-cat-tien",
+    "rung-tram-tra-su": "rung-tram-tra-su",
+    "vuon-quoc-gia-tram-chim": "vuon-quoc-gia-tram-chim",
+    "vuon-quoc-gia-u-minh-thuong": "vuon-quoc-gia-u-minh-thuong",
+    "vuon-quoc-gia-mui-ca-mau": "vuon-quoc-gia-mui-ca-mau",
+    "khu-bao-ton-thien-nhien-van-long": "khu-bao-ton-thien-nhien-van-long",
+    "vuon-quoc-gia-bach-ma": "vuon-quoc-gia-bach-ma",
+    "khu-du-lich-sinh-thai-gao-giong": "khu-du-lich-sinh-thai-gao-giong"
+  }
+}
