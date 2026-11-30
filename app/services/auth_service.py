@@ -1,5 +1,7 @@
 import os
 import jwt
+import hmac
+import hashlib
 
 from datetime import datetime, timedelta, timezone
 from dotenv import load_dotenv
@@ -50,3 +52,9 @@ def create_access_token(data: dict) -> str:
     )
 
     return token
+
+
+def password_fingerprint(hashed_password: str) -> str:
+    if not SECRET_KEY:
+        raise RuntimeError("Chưa cấu hình JWT_SECRET_KEY")
+    return hmac.new(SECRET_KEY.encode(), hashed_password.encode(), hashlib.sha256).hexdigest()

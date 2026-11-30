@@ -2,7 +2,7 @@
 from typing import Annotated
 
 from pydantic import BaseModel, EmailStr, Field, ConfigDict, AliasPath, BeforeValidator
-from pydantic import model_validator
+from pydantic import model_validator, field_validator
 
 
 def strip_identity_whitespace(value: object) -> object:
@@ -23,6 +23,19 @@ class UserRegister(BaseModel):
 class UserLogin(BaseModel):
     email: InputEmail = Field(max_length=150)
     password: str
+
+
+class UserProfileUpdate(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    full_name: TrimmedText | None = Field(default=None, min_length=2, max_length=100)
+    username: TrimmedText | None = Field(default=None, min_length=3, max_length=50)
+
+    @field_validator("full_name", "username")
+    @classmethod
+    def reject_null(cls, value):
+        if value is None:
+            raise ValueError("Không được để trống")
+        return value
 
 
 class UserResponse(BaseModel):
@@ -49,6 +62,21 @@ class TokenResponse(BaseModel):
 
 class ForgotPasswordRequest(BaseModel):
     email: InputEmail = Field(max_length=150)
+
+
+class ChangePasswordRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    current_password: str = Field(min_length=1, max_length=128)
+    new_password: str = Field(min_length=8, max_length=128)
+    confirm_password: str = Field(min_length=8, max_length=128)
+
+    @model_validator(mode="after")
+    def check_passwords(self):
+        if self.new_password != self.confirm_password:
+            raise ValueError("Mật khẩu xác nhận không khớp")
+        if self.new_password == self.current_password:
+            raise ValueError("Mật khẩu mới phải khác mật khẩu hiện tại")
+        return self
 
 
 class ResetPasswordRequest(BaseModel):

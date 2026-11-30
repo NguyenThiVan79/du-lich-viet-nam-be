@@ -1,5 +1,5 @@
 from sqlalchemy import (
-    Column, Integer, String, Text, Boolean, DateTime, ForeignKey,
+    Column, Integer, VARCHAR, Text, Boolean, DateTime, ForeignKey,
     Index, true, false,
 )
 from sqlalchemy.sql import func
@@ -19,8 +19,8 @@ class Destination(Base):
     id = Column(Integer, primary_key=True)
     category_id = Column(Integer, ForeignKey("categories.id", ondelete="RESTRICT"), nullable=False)
     province_id = Column(Integer, ForeignKey("provinces.id", ondelete="RESTRICT"), nullable=False)
-    name = Column(String(200), nullable=False)
-    slug = Column(String(220), unique=True, nullable=False)
+    name = Column(VARCHAR(200), nullable=False)
+    slug = Column(VARCHAR(220), unique=True, nullable=False)
     address = Column(Text, nullable=True)
     description = Column(Text, nullable=True)
     content = Column(Text, nullable=True)

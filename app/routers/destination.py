@@ -17,6 +17,8 @@ from app.schemas.destination import (
     DestinationSearchResponse,
 )
 from app.services.destination_search import filter_destination_query
+from app.schemas.pagination import PageResponse
+from app.services.pagination import PageNumber, PageSize, Search, search_query, paginate
 
 from app.routers.auth import get_current_admin
 
@@ -92,17 +94,22 @@ def get_destination_detail(slug: str, db: Session = Depends(get_db)):
 
 @router.get(
     "/admin/destinations",
-    response_model=list[DestinationResponse]
+    response_model=PageResponse[DestinationResponse]
 )
 def admin_get_destinations(
     db: Session = Depends(get_db),
-    current_admin=Depends(get_current_admin)
+    current_admin=Depends(get_current_admin),
+    page: PageNumber = 1, page_size: PageSize = 10, search: Search = "",
+    is_active: bool | None = None, is_featured: bool | None = None,
+    category_id: Annotated[int | None, Query(gt=0, le=2147483647)] = None,
+    province_id: Annotated[int | None, Query(gt=0, le=2147483647)] = None,
 ):
-    return (
-        db.query(Destination)
-        .order_by(Destination.id.desc())
-        .all()
-    )
+    query = search_query(db.query(Destination), search, Destination.name, Destination.slug, Destination.address)
+    for column, value in ((Destination.is_active, is_active), (Destination.is_featured, is_featured),
+                          (Destination.category_id, category_id), (Destination.province_id, province_id)):
+        if value is not None:
+            query = query.filter(column == value)
+    return paginate(query.order_by(Destination.id.desc()), page, page_size)
 
 @router.post(
     "/admin/destinations",

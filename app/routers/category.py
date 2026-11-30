@@ -14,6 +14,8 @@ from app.schemas.category import (
     PublicCategoryResponse,
 )
 from app.routers.auth import get_current_admin
+from app.schemas.pagination import PageResponse
+from app.services.pagination import PageNumber, PageSize, Search, search_query, paginate
 
 router = APIRouter()
 
@@ -70,17 +72,25 @@ def get_category_detail(slug: str, db: Session = Depends(get_db)):
 
 @router.get(
     "/admin/categories",
-    response_model=list[CategoryResponse]
+    response_model=PageResponse[CategoryResponse]
 )
 def admin_get_categories(
     db: Session = Depends(get_db),
-    current_admin=Depends(get_current_admin)
+    current_admin=Depends(get_current_admin),
+    page: PageNumber = 1, page_size: PageSize = 10, search: Search = "",
+    is_active: bool | None = None,
 ):
-    return (
-        db.query(Category)
-        .order_by(Category.id.desc())
-        .all()
-    )
+    query = search_query(db.query(Category), search, Category.name, Category.slug)
+    if is_active is not None:
+        query = query.filter(Category.is_active == is_active)
+    return paginate(query.order_by(Category.id.desc()), page, page_size)
+
+
+@router.get("/admin/category-options")
+def admin_category_options(db: Session = Depends(get_db), current_admin=Depends(get_current_admin)):
+    # Form choices are independent of the current list page and include hidden categories.
+    return [{"id": row.id, "name": row.name, "is_active": row.is_active}
+            for row in db.query(Category.id, Category.name, Category.is_active).order_by(Category.name, Category.id).all()]
 
 @router.post(
     "/admin/categories",

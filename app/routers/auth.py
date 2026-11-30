@@ -5,6 +5,7 @@ import hashlib
 import secrets
 import smtplib
 import ssl
+import hmac
 
 # from datetime import datetime, timezone
 from datetime import datetime, timezone, timedelta
@@ -13,7 +14,7 @@ from email.message import EmailMessage
 from fastapi import APIRouter, Depends, HTTPException, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from sqlalchemy.orm import Session
-from sqlalchemy.exc import IntegrityError
+from sqlalchemy.exc import IntegrityError, SQLAlchemyError
 from dotenv import load_dotenv
 
 from app.database import get_db
@@ -23,7 +24,8 @@ from app.models.password_reset_token import PasswordResetToken
 
 from app.schemas.user import (
     ForgotPasswordRequest,
-    ResetPasswordRequest
+    ResetPasswordRequest,
+    ChangePasswordRequest,
 )
 from app.schemas.user import (
     UserRegister,
@@ -35,7 +37,8 @@ from app.schemas.user import (
 from app.services.auth_service import (
     hash_password,
     verify_password,
-    create_access_token
+    create_access_token,
+    password_fingerprint,
 )
 
 load_dotenv()
@@ -140,8 +143,6 @@ def register(
             detail="ID vai trò user không hợp lệ"
         )
 
-    print("ROLE USER ID:", default_role.id)
-
     # 4. Tạo tài khoản mới
     new_user = User(
         full_name=user_data.full_name,
@@ -199,7 +200,8 @@ def login(
         )
 
     access_token = create_access_token({
-        "sub": str(user.id)
+        "sub": str(user.id),
+        "pwd": password_fingerprint(user.hashed_password),
     })
 
     return {
@@ -251,6 +253,12 @@ def get_current_user(
     if user is None or not user.is_active:
         raise credentials_exception
 
+    fingerprint = payload.get("pwd")
+    if not isinstance(fingerprint, str) or not hmac.compare_digest(
+        fingerprint, password_fingerprint(user.hashed_password)
+    ):
+        raise credentials_exception
+
     return user
 
 
@@ -273,6 +281,32 @@ def get_current_admin(current_user: User = Depends(get_current_user)):
             detail="Bạn không có quyền truy cập chức năng này"
         )
     return current_user
+
+
+@router.post("/change-password")
+def change_password(
+    request: ChangePasswordRequest,
+    db: Session = Depends(get_db),
+    current_user: User = Depends(get_current_user),
+):
+    # Reload after acquiring the lock so simultaneous requests cannot reuse an old password.
+    user = db.query(User).filter(User.id == current_user.id).populate_existing().with_for_update().first()
+    if user is None or not user.is_active:
+        raise HTTPException(status_code=401, detail="Vui lòng đăng nhập lại")
+    if not verify_password(request.current_password, user.hashed_password):
+        # A wrong current password must not invalidate the user's valid login session.
+        raise HTTPException(status_code=400, detail="Mật khẩu hiện tại không chính xác")
+    try:
+        user.hashed_password = hash_password(request.new_password)
+        db.query(PasswordResetToken).filter(
+            PasswordResetToken.user_id == user.id,
+            PasswordResetToken.used_at.is_(None),
+        ).update({"used_at": datetime.now(timezone.utc)}, synchronize_session=False)
+        db.commit()
+    except SQLAlchemyError:
+        db.rollback()
+        raise HTTPException(status_code=500, detail="Không thể đổi mật khẩu. Vui lòng thử lại.")
+    return {"message": "Đổi mật khẩu thành công. Vui lòng đăng nhập lại bằng mật khẩu mới."}
 
 # API QUÊN MẬT KHẨU
 @router.post("/forgot-password")

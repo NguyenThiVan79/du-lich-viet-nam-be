@@ -1,6 +1,6 @@
 
 from sqlalchemy import (
-    Column, Integer, String, Boolean, DateTime, ForeignKey
+    Column, Integer, VARCHAR, Boolean, DateTime, ForeignKey
 )
 from sqlalchemy.sql import func
 from sqlalchemy.orm import relationship
@@ -13,23 +13,23 @@ class User(Base):
 
     id = Column(Integer, primary_key=True, index=True)
 
-    full_name = Column(String(100), nullable=False)
+    full_name = Column(VARCHAR(100), nullable=False)
 
     username = Column(
-        String(50),
+        VARCHAR(50),
         unique=True,
         nullable=False,
         index=True
     )
 
     email = Column(
-        String(150),
+        VARCHAR(150),
         unique=True,
         nullable=False,
         index=True
     )
 
-    hashed_password = Column(String, nullable=False)
+    hashed_password = Column(VARCHAR(), nullable=False)
 
     # Phân quyền: user hoặc admin
     role_id = Column(
@@ -39,13 +39,6 @@ class User(Base):
     )
 
     role_info = relationship("Role")
-
-    # role = Column(
-    #     String(20),
-    #     nullable=False,
-    #     default="user",
-    #     server_default="user"
-    # )
 
     is_active = Column(Boolean, default=True, nullable=False)
 

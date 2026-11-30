@@ -8,7 +8,7 @@
       "slug": "dao-ly-son",
       "category_slug": "bien-dao",
       "province_slug": "quang-ngai",
-      "address": "Đảo Lý Sơn, Quảng Ngãi",
+      "address": "Đảo Lớn (Cù Lao Ré) và đảo Bé, đặc khu Lý Sơn, tỉnh Quảng Ngãi; tuyến đường biển từ cảng Sa Kỳ ra Lý Sơn.",
       "description": "Đảo biển nổi bật với địa hình núi lửa, vách đá ven bờ, ruộng tỏi và văn hóa làng chài.",
       "sources": [
         "https://vietnam.travel/things-to-do/visit-ly-son-island-for-pristine-beaches-and-more/",
@@ -21,7 +21,7 @@
       "slug": "dinh-fansipan",
       "category_slug": "nui-rung",
       "province_slug": "lao-cai",
-      "address": "Dãy Hoàng Liên Sơn, khu vực Sa Pa, Lào Cai",
+      "address": "Đỉnh Fansipan, dãy Hoàng Liên Sơn; điểm tiếp cận bằng cáp treo: Sun World Fansipan Legend, 89B Nguyễn Chí Thanh, phường Sa Pa, tỉnh Lào Cai.",
       "description": "Điểm ngắm cảnh trên dãy Hoàng Liên Sơn, nổi bật với núi cao, mây và những sườn rừng trải dài.",
       "sources": [
         "https://vietnam.travel/things-to-do/why-fansipan-must-do-sa-pa/"
@@ -33,7 +33,7 @@
       "slug": "cao-nguyen-moc-chau",
       "category_slug": "nui-rung",
       "province_slug": "son-la",
-      "address": "Khu vực cao nguyên Mộc Châu, Sơn La",
+      "address": "Cao nguyên Mộc Châu, tỉnh Sơn La; khu vực tham quan trải rộng quanh các phường Mộc Châu, Mộc Sơn, Thảo Nguyên và Vân Sơn.",
       "description": "Cao nguyên với những đồi chè, đồng cỏ, vườn cây và bản làng mang bản sắc văn hóa Tây Bắc.",
       "sources": [
         "https://vietnam.travel/things-to-do/moc-chau-your-one-stop-nature-escape/",
@@ -46,7 +46,7 @@
       "slug": "ho-ba-be",
       "category_slug": "nui-rung",
       "province_slug": "thai-nguyen",
-      "address": "Khu vực Vườn quốc gia Ba Bể, Thái Nguyên",
+      "address": "Hồ Ba Bể, xã Ba Bể, tỉnh Thái Nguyên; khu vực ven hồ Bó Lù, Pác Ngòi và Cốc Tộc (địa danh thôn cũ).",
       "description": "Hồ nước ngọt giữa núi đá vôi và rừng, thích hợp cho ngắm cảnh, đi thuyền và khám phá bản làng.",
       "sources": [
         "https://nbca.gov.vn/khu-ramsar-ho-ba-be-tinh-bac-kan-2011/",
@@ -59,7 +59,7 @@
       "slug": "nui-ba-den",
       "category_slug": "nui-rung",
       "province_slug": "tay-ninh",
-      "address": "Khu vực núi Bà Đen, Tây Ninh",
+      "address": "Núi Bà Đen, khu phố Ninh Phú, phường Bình Minh, tỉnh Tây Ninh; điểm đón khách: Sun World Ba Den Mountain.",
       "description": "Ngọn núi nổi bật giữa đồng bằng Tây Ninh, kết hợp cảnh quan vùng cao với không gian văn hóa tâm linh.",
       "sources": [
         "https://sunworld.vn/en/ba-den/about-us",
@@ -72,7 +72,7 @@
       "slug": "hoang-thanh-thang-long",
       "category_slug": "di-tich-lich-su",
       "province_slug": "ha-noi",
-      "address": "Khu di tích Hoàng thành Thăng Long, Hà Nội",
+      "address": "Khu di sản Hoàng thành Thăng Long, số 19C đường Hoàng Diệu, phường Ba Đình, thành phố Hà Nội.",
       "description": "Di sản thế giới giữa Hà Nội, lưu giữ dấu tích cung đình và các lớp khảo cổ của kinh đô Thăng Long.",
       "sources": [
         "https://whc.unesco.org/en/list/1328/"
@@ -84,7 +84,7 @@
       "slug": "van-mieu-quoc-tu-giam",
       "category_slug": "di-tich-lich-su",
       "province_slug": "ha-noi",
-      "address": "Khu di tích Văn Miếu - Quốc Tử Giám, Hà Nội",
+      "address": "Khu di tích Văn Miếu - Quốc Tử Giám, số 58 phố Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, thành phố Hà Nội.",
       "description": "Di tích tiêu biểu về truyền thống hiếu học, kiến trúc cổ và lịch sử giáo dục Việt Nam.",
       "sources": [
         "https://www.vanmieu.gov.vn/vi/introduction/site-history",
@@ -97,7 +97,7 @@
       "slug": "thanh-nha-ho",
       "category_slug": "di-tich-lich-su",
       "province_slug": "thanh-hoa",
-      "address": "Khu di tích Thành nhà Hồ, Thanh Hóa",
+      "address": "Khu di sản Thành nhà Hồ, xã Tây Đô, tỉnh Thanh Hóa (khu vực Vĩnh Tiến - Vĩnh Long, huyện Vĩnh Lộc cũ).",
       "description": "Di sản thế giới với thành lũy bằng đá, thể hiện kỹ thuật xây dựng và tư duy quy hoạch cuối thế kỷ XIV.",
       "sources": [
         "https://whc.unesco.org/en/list/1358/",
@@ -110,7 +110,7 @@
       "slug": "thanh-dia-my-son",
       "category_slug": "van-hoa",
       "province_slug": "da-nang",
-      "address": "Khu di tích Mỹ Sơn, Đà Nẵng",
+      "address": "Khu đền tháp Mỹ Sơn, thôn Mỹ Sơn, xã Thu Bồn, thành phố Đà Nẵng (khu vực xã Duy Phú, huyện Duy Xuyên cũ).",
       "description": "Di sản văn hóa thế giới với các nhóm đền tháp Chăm, nghệ thuật kiến trúc gạch và dấu ấn tín ngưỡng.",
       "sources": [
         "https://whc.unesco.org/en/list/949/"
@@ -122,7 +122,7 @@
       "slug": "lang-gom-bat-trang",
       "category_slug": "van-hoa",
       "province_slug": "ha-noi",
-      "address": "Làng gốm Bát Tràng, Hà Nội",
+      "address": "Làng gốm Bát Tràng, khu vực làng cổ và chợ gốm bên tả ngạn sông Hồng, xã Bát Tràng, thành phố Hà Nội.",
       "description": "Làng nghề ven sông Hồng nổi tiếng với gốm sứ, xưởng thủ công và hoạt động trải nghiệm tạo hình sản phẩm.",
       "sources": [
         "https://vietnam.travel/things-to-do/full-day-trip-bat-trang-pottery-village/",
@@ -135,7 +135,7 @@
       "slug": "lang-co-duong-lam",
       "category_slug": "van-hoa",
       "province_slug": "ha-noi",
-      "address": "Khu vực làng cổ Đường Lâm, Hà Nội",
+      "address": "Làng cổ Đường Lâm, khu vực Mông Phụ, Đông Sàng, Cam Thịnh, Đoài Giáp và Cam Lâm, phường Sơn Tây, thành phố Hà Nội.",
       "description": "Không gian làng quê Bắc Bộ với cổng làng, đình, nhà cổ và những bức tường đá ong đặc trưng.",
       "sources": [
         "https://sovhtt.hanoi.gov.vn/net-dac-trung-lam-nen-suc-hap-dan-o-lang-co-duong-lam/",
@@ -148,7 +148,7 @@
       "slug": "vuon-quoc-gia-cuc-phuong",
       "category_slug": "sinh-thai",
       "province_slug": "ninh-binh",
-      "address": "Khu vực tham quan Cúc Phương, Ninh Bình",
+      "address": "Cổng và Trung tâm Giáo dục môi trường, Dịch vụ Vườn quốc gia Cúc Phương, xã Cúc Phương, tỉnh Ninh Bình.",
       "description": "Vườn quốc gia với rừng trên núi đá vôi, tuyến đi bộ và các hoạt động tìm hiểu bảo tồn thiên nhiên.",
       "sources": [
         "https://vietnam.travel/things-to-do/7-amazing-national-parks-vietnam/",
@@ -161,7 +161,7 @@
       "slug": "vuon-quoc-gia-cat-tien",
       "category_slug": "sinh-thai",
       "province_slug": "dong-nai",
-      "address": "Khu vực Nam Cát Tiên, Đồng Nai",
+      "address": "Cổng và Trung tâm Du khách Vườn quốc gia Cát Tiên, xã Nam Cát Tiên, tỉnh Đồng Nai.",
       "description": "Điểm khám phá rừng nhiệt đới với hệ sinh thái đa dạng, cảnh quan sông và khu đất ngập nước Bàu Sấu.",
       "sources": [
         "https://cattiennationalpark.com.vn/gioi-thieu/",
@@ -174,7 +174,7 @@
       "slug": "rung-tram-tra-su",
       "category_slug": "sinh-thai",
       "province_slug": "an-giang",
-      "address": "Khu vực rừng tràm Trà Sư, An Giang",
+      "address": "Khu du lịch Rừng tràm Trà Sư, xã An Cư, tỉnh An Giang (khu vực Văn Giáo - Tịnh Biên cũ).",
       "description": "Cảnh quan rừng tràm và kênh rạch, thích hợp cho đi thuyền, quan sát chim và tìm hiểu vùng đất ngập nước.",
       "sources": [
         "https://vietnam.travel/things-to-do/lost-green-wonderland-tra-su-cajuput-forest/",
@@ -187,7 +187,7 @@
       "slug": "vuon-quoc-gia-tram-chim",
       "category_slug": "sinh-thai",
       "province_slug": "dong-thap",
-      "address": "Khu vực Tràm Chim, Đồng Tháp",
+      "address": "Vườn quốc gia Tràm Chim, đường Nguyễn Trung Trực, ấp 4, xã Tràm Chim, tỉnh Đồng Tháp.",
       "description": "Vùng đất ngập nước Đồng Tháp Mười với đồng cỏ, rừng tràm và môi trường sống của nhiều loài chim.",
       "sources": [
         "https://en.nbca.gov.vn/vuon-quoc-gia-tram-chim-dong-thap/",
@@ -200,7 +200,7 @@
       "slug": "vuon-quoc-gia-u-minh-thuong",
       "category_slug": "sinh-thai",
       "province_slug": "an-giang",
-      "address": "Khu vực U Minh Thượng, An Giang",
+      "address": "Vườn quốc gia U Minh Thượng, ấp Cộng Sự, xã U Minh Thượng, tỉnh An Giang.",
       "description": "Hệ sinh thái rừng tràm trên đất than bùn, vùng nước ngọt và sinh cảnh quan trọng của nhiều loài động vật.",
       "sources": [
         "https://en.nbca.gov.vn/vuon-quoc-gia-u-minh-thuong-kien-giang/",
@@ -213,7 +213,7 @@
       "slug": "vuon-quoc-gia-mui-ca-mau",
       "category_slug": "sinh-thai",
       "province_slug": "ca-mau",
-      "address": "Khu vực Đất Mũi, Cà Mau",
+      "address": "Vườn quốc gia Mũi Cà Mau, ấp Rạch Tàu Đông, xã Đất Mũi, tỉnh Cà Mau.",
       "description": "Không gian rừng ngập mặn và bãi bồi ven biển, gắn với cảnh quan đặc trưng của vùng Đất Mũi.",
       "sources": [
         "https://en.nbca.gov.vn/vuon-quoc-gia-mui-ca-mau-ca-mau/"
@@ -225,7 +225,7 @@
       "slug": "khu-bao-ton-thien-nhien-van-long",
       "category_slug": "sinh-thai",
       "province_slug": "ninh-binh",
-      "address": "Khu vực đầm Vân Long, Ninh Bình",
+      "address": "Khu bảo tồn thiên nhiên Vân Long, khu vực bến thuyền ven đầm tại Tập Ninh, xã Gia Vân, tỉnh Ninh Bình.",
       "description": "Vùng đất ngập nước dưới chân núi đá vôi, có cảnh quan yên tĩnh và giá trị bảo tồn voọc mông trắng.",
       "sources": [
         "https://rsis.ramsar.org/RISapp/files/RISrep/VN2360RIS_1810_en.pdf",
@@ -238,7 +238,7 @@
       "slug": "vuon-quoc-gia-bach-ma",
       "category_slug": "sinh-thai",
       "province_slug": "hue",
-      "address": "Khu vực núi Bạch Mã, Huế",
+      "address": "Vườn quốc gia Bạch Mã, đường vào vườn từ Quốc lộ 1A, xã Phú Lộc, thành phố Huế; điểm tiếp cận: cổng và trung tâm đón khách của vườn.",
       "description": "Vườn quốc gia miền Trung với cảnh quan núi rừng, các tuyến đi bộ và hệ sinh thái đa dạng.",
       "sources": [
         "https://vietnam.travel/things-to-do/7-amazing-national-parks-vietnam/",
@@ -251,7 +251,7 @@
       "slug": "khu-du-lich-sinh-thai-gao-giong",
       "category_slug": "sinh-thai",
       "province_slug": "dong-thap",
-      "address": "Khu vực Gáo Giồng, Đồng Tháp",
+      "address": "Khu du lịch sinh thái Gáo Giồng, khu vực rừng tràm Gáo Giồng, xã Phong Mỹ, tỉnh Đồng Tháp (khu vực xã Gáo Giồng, huyện Cao Lãnh cũ).",
       "description": "Điểm du lịch giữa rừng tràm và kênh nước, kết hợp ngắm chim với trải nghiệm ẩm thực đồng quê.",
       "sources": [
         "https://dongthaptourism.com.vn/wp-content/uploads/2022/03/9-DL6-GAO-GIONG-SA-DEC-1NGAY-.pdf",

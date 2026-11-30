@@ -4,13 +4,16 @@ from fastapi.middleware.cors import CORSMiddleware
 
 # Import routers
 from app.routers import hello, auth
-from app.routers import category, destination, province, user, statistics
+from app.routers import category, destination, province, user, statistics, favorite, review
 
 app = FastAPI(
     title="Du Lich Viet Nam API",
     description="Backend website giới thiệu các địa điểm du lịch Việt Nam",
     version="1.0.0"
 )
+
+app.include_router(favorite.router, prefix="/api", tags=["Favorites"])
+app.include_router(review.router, prefix="/api", tags=["Reviews"])
 
 
 # Cấu hình CORS

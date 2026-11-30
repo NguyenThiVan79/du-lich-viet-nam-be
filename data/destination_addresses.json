@@ -1,0 +1,187 @@
+{
+  "reviewed_on": "2026-11-30",
+  "language": "vi",
+  "policy": "Địa điểm có phạm vi rộng ghi rõ khu vực hoặc điểm tiếp cận tham khảo; không xem địa chỉ cổng, bến tàu hay quảng trường là địa chỉ duy nhất của toàn bộ điểm đến. Đối chiếu nguồn vị trí và tên đơn vị hành chính hiện hành; không tự đặt số nhà.",
+  "destinations": [
+    {
+      "slug": "dao-phu-quoc",
+      "address": "Đảo Phú Quốc, đặc khu Phú Quốc, tỉnh An Giang; khu vực trung tâm tham khảo: Dương Đông.",
+      "sources": ["https://phuquoc.angiang.gov.vn/trung-tam-thuong-mai-duong-dong", "https://phuquoc.angiang.gov.vn/khoi-cong-du-an-nha-may-nuoc-duong-dong-2-o-phu-quoc"]
+    },
+    {
+      "slug": "eo-gio",
+      "address": "Thắng cảnh Eo Gió, khu vực Lý Lương - Nhơn Lý, phường Quy Nhơn Đông, tỉnh Gia Lai.",
+      "sources": ["https://dulichquynhon.binhdinh.gov.vn/vi/eogiolandscape", "https://qterraquynhon.net/quy-nhon-thuoc-tinh-nao/"]
+    },
+    {
+      "slug": "nha-trang",
+      "address": "Khu vực ven biển Nha Trang, tỉnh Khánh Hòa; điểm tham khảo: Quảng trường 2 Tháng 4, đường Trần Phú, phường Nha Trang.",
+      "sources": ["https://paivietnam.vn/vi/locations/all-locations/quang-truong-2-thang-4-1011?from=location", "https://baokhanhhoa.vn/tin-tuc-dia-phuong/202604/phuong-nha-trang-tiep-tuc-xu-ly-nhieu-truong-hop-kinh-doanh-de-xelan-chiem-long-duong-via-he-53c7049/"]
+    },
+    {
+      "slug": "bai-bien-my-khe",
+      "address": "Bãi biển Mỹ Khê, dọc đường Võ Nguyên Giáp, phường An Hải, thành phố Đà Nẵng.",
+      "sources": ["https://paivietnam.vn/vi/locations/all-locations/bai-bien-my-khe-300"]
+    },
+    {
+      "slug": "vinh-ha-long",
+      "address": "Vịnh Hạ Long, tỉnh Quảng Ninh; điểm lên tàu tham khảo: Cảng tàu khách quốc tế Tuần Châu, phía nam đảo Tuần Châu, phường Tuần Châu.",
+      "sources": ["https://csdl.vietnamtourism.gov.vn/cslt/?datatype=&item=&page=919", "https://gobooking.com.vn/tin-tuc/ben-du-thuyen-tuan-chau"]
+    },
+    {
+      "slug": "da-lat",
+      "address": "Khu vực Đà Lạt, tỉnh Lâm Đồng; điểm trung tâm tham khảo: Quảng trường Lâm Viên, đường Trần Quốc Toản, phường Xuân Hương - Đà Lạt.",
+      "sources": ["https://visitlamdong.vn/vi/quangtruonglamvien"]
+    },
+    {
+      "slug": "sa-pa",
+      "address": "Khu vực trung tâm phường Sa Pa, tỉnh Lào Cai; điểm tham khảo: quảng trường trước Nhà thờ đá Sa Pa, phố Hàm Rồng.",
+      "sources": ["https://paivietnam.vn/vi/locations/all-locations/nha-tho-da-sapa-1176", "https://visitsapa.com.vn/vi/top-cac-diem-du-lich-sa-pa-noi-tieng-du-khach-khong-nen-bo-qua-6758"]
+    },
+    {
+      "slug": "con-dao",
+      "address": "Quần đảo Côn Đảo, đặc khu Côn Đảo, Thành phố Hồ Chí Minh; khu vực trung tâm tham khảo: đường Tôn Đức Thắng trên đảo Côn Sơn.",
+      "sources": ["https://condao.com.vn/vi/page/gioi-thieu-chung.html", "https://condao.com.vn/vi/news/Tin-tuc/thay-doi-cau-cang-de-tra-don-khach-tai-con-dao-2505.html"]
+    },
+    {
+      "slug": "dai-noi-hue",
+      "address": "Đại Nội Huế, cổng Ngọ Môn, đường 23 Tháng 8, phường Phú Xuân, thành phố Huế.",
+      "sources": ["https://huetripo.hue.gov.vn/diem-tham-quan/di-tich/duyet-thi-duong-449632", "https://tuongtac.hue.gov.vn/phan-anh/tuyen-duong-23-thang-8-nay-thanh-diem-buon-ban-nhan-dip-festival-hue-a3649.html"]
+    },
+    {
+      "slug": "cho-noi-cai-rang",
+      "address": "Trên sông Cần Thơ, khu vực chợ nổi thuộc phường Cái Răng, thành phố Cần Thơ; tham quan bằng thuyền, không phải địa chỉ số nhà trên bờ.",
+      "sources": ["https://paivietnam.vn/vi/locations/all-locations/cho-noi-cai-rang-483", "https://csdl.vietnamtourism.gov.vn/shop/?item=235"]
+    },
+    {
+      "slug": "pho-co-hoi-an",
+      "address": "Khu phố cổ dọc các đường Trần Phú, Nguyễn Thái Học và Bạch Đằng, phường Hội An, thành phố Đà Nẵng.",
+      "sources": ["https://hoianheritage.danang.gov.vn/vi/bao-chi/bao-chi-ve-di-san/lanh-dao-thanh-pho-du-le-hoi-nguyen-tieu-tai-hoi-an-491.html", "https://hoianheritage.danang.gov.vn/vi/news/Tin-tuc-su-kien/le-via-quan-thanh-de-quan-net-dep-van-hoa-tam-linh-o-hoi-an-1771.html"]
+    },
+    {
+      "slug": "ho-hoan-kiem",
+      "address": "Hồ Hoàn Kiếm, khu vực các phố Đinh Tiên Hoàng, Lê Thái Tổ và Hàng Khay, phường Hoàn Kiếm, thành phố Hà Nội.",
+      "sources": ["https://sovhtt.hanoi.gov.vn/wp-content/uploads/2025/12/00ke-hoach-photo-hanoi-so-vhtt.pdf", "https://vnexpress.net/nguoi-dan-gop-y-phuong-an-quy-hoach-ho-guom-5118298.html"]
+    },
+    {
+      "slug": "vuon-quoc-gia-yok-don",
+      "address": "Vườn quốc gia Yok Đôn, xã Buôn Đôn, tỉnh Đắk Lắk; điểm tiếp cận: Trung tâm Du lịch Yok Don tại cổng vườn.",
+      "sources": ["https://tour.yokdonnationalpark.vn/"]
+    },
+    {
+      "slug": "phong-nha-ke-bang",
+      "address": "Khu vực Vườn quốc gia Phong Nha - Kẻ Bàng, tỉnh Quảng Trị; điểm tiếp cận tham khảo: Trung tâm Du lịch Phong Nha - Kẻ Bàng, xã Phong Nha.",
+      "sources": ["https://phongnhakebang.vn/lien-he"]
+    },
+    {
+      "slug": "quan-the-danh-thang-trang-an",
+      "address": "Quần thể danh thắng Tràng An, tỉnh Ninh Bình; điểm tiếp cận: bến thuyền Khu du lịch sinh thái Tràng An, phường Tây Hoa Lư.",
+      "sources": ["https://dulichninhbinh.com.vn/item/1180"]
+    },
+    {
+      "slug": "chua-dau",
+      "address": "Đường Lạc Long Quân, phường Trí Quả, tỉnh Bắc Ninh.",
+      "sources": ["https://places.vn/khu-vuc/phuong-tri-qua", "https://triqua.bacninh.gov.vn/news/-/details/72984/van-hoa-lich-su-86058631"]
+    },
+    {
+      "slug": "dao-ly-son",
+      "address": "Đảo Lớn (Cù Lao Ré) và đảo Bé, đặc khu Lý Sơn, tỉnh Quảng Ngãi; tuyến đường biển từ cảng Sa Kỳ ra Lý Sơn.",
+      "sources": ["https://lyson.quangngai.gov.vn/danh-muc-cot-phai/gioi-thieu/dieu-kien-tu-nhien", "https://vnmha.mae.gov.vn/quang-ngai-dieu-chinh-ranh-gioi-quy-mo-khu-bao-ton-bien-ly-son-17848.htm"]
+    },
+    {
+      "slug": "dinh-fansipan",
+      "address": "Đỉnh Fansipan, dãy Hoàng Liên Sơn; điểm tiếp cận bằng cáp treo: Sun World Fansipan Legend, 89B Nguyễn Chí Thanh, phường Sa Pa, tỉnh Lào Cai.",
+      "sources": ["https://sunworld.vn/fansipan/diem-den", "https://sunworld.vn/vi/fansipan/gioi-thieu"]
+    },
+    {
+      "slug": "cao-nguyen-moc-chau",
+      "address": "Cao nguyên Mộc Châu, tỉnh Sơn La; khu vực tham quan trải rộng quanh các phường Mộc Châu, Mộc Sơn, Thảo Nguyên và Vân Sơn.",
+      "sources": ["https://thongtindoingoai.sonla.gov.vn/content-1401-trai-nghiem-hai-dau-tay-o-moc-chau.html"]
+    },
+    {
+      "slug": "ho-ba-be",
+      "address": "Hồ Ba Bể, xã Ba Bể, tỉnh Thái Nguyên; khu vực ven hồ Bó Lù, Pác Ngòi và Cốc Tộc (địa danh thôn cũ).",
+      "sources": ["https://nongnghiepmoitruong.vn/xu-ly-vi-pham-dat-dai-o-ba-be-can-dat-ly-thau-tinh-d831428.html", "https://vov2.vov.vn/van-hoa-giai-tri/hop-tac-xa-tham-gia-phat-trien-du-lich-cong-dong-tai-ho-ba-be-56365.vov2"]
+    },
+    {
+      "slug": "nui-ba-den",
+      "address": "Núi Bà Đen, khu phố Ninh Phú, phường Bình Minh, tỉnh Tây Ninh; điểm đón khách: Sun World Ba Den Mountain.",
+      "sources": ["https://sunworld.vn/vi/ba-den/lien-he"]
+    },
+    {
+      "slug": "hoang-thanh-thang-long",
+      "address": "Khu di sản Hoàng thành Thăng Long, số 19C đường Hoàng Diệu, phường Ba Đình, thành phố Hà Nội.",
+      "sources": ["https://trungbayonline.hoangthanhthanglong.vn/Home/Contact", "https://cityguide.vn/vn/hanoi/dia-diem/hoang-thanh-thang-long"]
+    },
+    {
+      "slug": "van-mieu-quoc-tu-giam",
+      "address": "Khu di tích Văn Miếu - Quốc Tử Giám, số 58 phố Quốc Tử Giám, phường Văn Miếu - Quốc Tử Giám, thành phố Hà Nội.",
+      "sources": ["https://sotaichinh.hanoi.gov.vn/Medias/2/11/2025/12/23/c8be7ff1-d23a-4b14-ad73-0ff8490353c4.pdf"]
+    },
+    {
+      "slug": "thanh-nha-ho",
+      "address": "Khu di sản Thành nhà Hồ, xã Tây Đô, tỉnh Thanh Hóa (khu vực Vĩnh Tiến - Vĩnh Long, huyện Vĩnh Lộc cũ).",
+      "sources": ["https://visitthanhhoa.vn/vi/detailnews/?id=news_12134&t=thanh-nha-ho-dau-an-kinh-do-da-hon-sau-the-ky", "https://dsvh.gov.vn/Upload/files/Tap%20chi%20DSVH/So%2037/3721_Thanh%20nha%20Ho%20mot%20di%20san%20van%20hoa%20the%20gioi%20doc%20dao.pdf"]
+    },
+    {
+      "slug": "thanh-dia-my-son",
+      "address": "Khu đền tháp Mỹ Sơn, thôn Mỹ Sơn, xã Thu Bồn, thành phố Đà Nẵng (khu vực xã Duy Phú, huyện Duy Xuyên cũ).",
+      "sources": ["https://static2.vietstock.vn/vietstock/2026/4/22/20260422___dxv___bien_ban__nghi_quyet_va_tai_lieu_dhcdtn_2026_thong_qua.pdf", "https://thubon.danang.gov.vn/en/web/xa-thu-bon/w/xa-thu-bon-to-chuc-hoi-nghi-tong-ket-cong-tac-bau-cu-truong-thon-nhiem-ky-2025-2030"]
+    },
+    {
+      "slug": "lang-gom-bat-trang",
+      "address": "Làng gốm Bát Tràng, khu vực làng cổ và chợ gốm bên tả ngạn sông Hồng, xã Bát Tràng, thành phố Hà Nội.",
+      "sources": ["https://battrang.hanoi.gov.vn/di-tich-lich-su-va-van-hoa/le-hoi-lang-bat-trang-di-san-van-hoa-phi-vat-the-quoc-gia-2757250705165659004.htm", "https://csdl.vietnamtourism.gov.vn/dest/?item=198"]
+    },
+    {
+      "slug": "lang-co-duong-lam",
+      "address": "Làng cổ Đường Lâm, khu vực Mông Phụ, Đông Sàng, Cam Thịnh, Đoài Giáp và Cam Lâm, phường Sơn Tây, thành phố Hà Nội.",
+      "sources": ["https://sqhx-hanoi.mediacdn.vn/91579363132710912/2025/12/10/phu-luc-kt-xh-17653601575691006971580.pdf", "https://thanhtra.com.vn/photo-story-BD5344A0A/tuong-nep-mong-phu-chat-chiu-tu-hat-nep-den-vi-que-fd5a08fa9.html"]
+    },
+    {
+      "slug": "vuon-quoc-gia-cuc-phuong",
+      "address": "Cổng và Trung tâm Giáo dục môi trường, Dịch vụ Vườn quốc gia Cúc Phương, xã Cúc Phương, tỉnh Ninh Bình.",
+      "sources": ["https://cucphuongtourism.com/index.php/vi/contact-us.html", "https://visitninhbinh.org/listing/vuon-quoc-gia-cuc-phuong/"]
+    },
+    {
+      "slug": "vuon-quoc-gia-cat-tien",
+      "address": "Cổng và Trung tâm Du khách Vườn quốc gia Cát Tiên, xã Nam Cát Tiên, tỉnh Đồng Nai.",
+      "sources": ["https://cattiennationalpark.com.vn/lien-he/", "https://www.vuonquocgiacattien.vn/"]
+    },
+    {
+      "slug": "rung-tram-tra-su",
+      "address": "Khu du lịch Rừng tràm Trà Sư, xã An Cư, tỉnh An Giang (khu vực Văn Giáo - Tịnh Biên cũ).",
+      "sources": ["https://checkinangiang.vn/vi/rungtramtrasu2", "https://congan.angiang.gov.vn/cong-an-xa-an-cu-phoi-hop-kiem-tra-an-toan-phong-chay-chua-chay-rung-tram-tra-su"]
+    },
+    {
+      "slug": "vuon-quoc-gia-tram-chim",
+      "address": "Vườn quốc gia Tràm Chim, đường Nguyễn Trung Trực, ấp 4, xã Tràm Chim, tỉnh Đồng Tháp.",
+      "sources": ["https://dongthap.gov.vn/vuon-quoc-gia-tram-chim"]
+    },
+    {
+      "slug": "vuon-quoc-gia-u-minh-thuong",
+      "address": "Vườn quốc gia U Minh Thượng, ấp Cộng Sự, xã U Minh Thượng, tỉnh An Giang.",
+      "sources": ["https://masothue.com/1700460269-vuon-quoc-gia-u-minh-thuong", "https://findbase.vn/ma-so-thue/1700460269-vuon-quoc-gia-u-minh-thuong"]
+    },
+    {
+      "slug": "vuon-quoc-gia-mui-ca-mau",
+      "address": "Vườn quốc gia Mũi Cà Mau, ấp Rạch Tàu Đông, xã Đất Mũi, tỉnh Cà Mau.",
+      "sources": ["https://files-vnportalcmu.camau.gov.vn/cmu-chinhquyen/2725/tintuc/2026/1/KE%20HOACH%20TIEP%20CONG%20DAN%202026.signed.639036495010129324.pdf", "https://dulichdatmui.camau.gov.vn/vi/vqgmcm"]
+    },
+    {
+      "slug": "khu-bao-ton-thien-nhien-van-long",
+      "address": "Khu bảo tồn thiên nhiên Vân Long, khu vực bến thuyền ven đầm tại Tập Ninh, xã Gia Vân, tỉnh Ninh Bình.",
+      "sources": ["https://sonnmt.ninhbinh.gov.vn/public/userfiles/Mai_Mai/v%C3%A2n_long.pdf", "https://findbase.vn/ma-so-thue/2700338729-ban-quan-ly-rung-dac-dung-hoa-lu-van-long"]
+    },
+    {
+      "slug": "vuon-quoc-gia-bach-ma",
+      "address": "Vườn quốc gia Bạch Mã, đường vào vườn từ Quốc lộ 1A, xã Phú Lộc, thành phố Huế; điểm tiếp cận: cổng và trung tâm đón khách của vườn.",
+      "sources": ["https://tuongtac.hue.gov.vn/phan-anh/kien-nghi-bo-sung-dien-duong-tai-duong-vao-vuon-quoc-gia-bach-ma-a176749.html", "https://congbao.hue.gov.vn/2026/02_03/BanInCB_2026_02_03_2_signed.pdf"]
+    },
+    {
+      "slug": "khu-du-lich-sinh-thai-gao-giong",
+      "address": "Khu du lịch sinh thái Gáo Giồng, khu vực rừng tràm Gáo Giồng, xã Phong Mỹ, tỉnh Đồng Tháp (khu vực xã Gáo Giồng, huyện Cao Lãnh cũ).",
+      "sources": ["https://dulich.dongthap.gov.vn/vi/dulichgaogiong", "https://dongthap.gov.vn/en/web/cong-thong-tin-dtp/tin-tuc/chi-tiet?id=6498159"]
+    }
+  ]
+}
